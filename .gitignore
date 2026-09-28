@@ -1,0 +1,22 @@
+# Executables & object files
+exp_a
+exp_b
+exp_c
+exp_d
+exp_a.exe
+exp_b.exe
+exp_c.exe
+exp_d.exe
+*.o
+*.out
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/

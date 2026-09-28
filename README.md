@@ -237,13 +237,22 @@ The Python notebook (`analysis.ipynb`) produces **4 charts**:
 
 ### Step 1 — Compile and Run the C Experiments (Linux / WSL2)
 
+**Option A: Using Makefile (Recommended)**
 ```bash
 # Clone the repo
 git clone https://github.com/Rajapakshaminindu/Why-Your-Data-Runs-Slow-A-CPU-Cache-Study.git
-cd Why-Your-Data-Runs-Slow-A-CPU-Cache-Study/experiments
+cd Why-Your-Data-Runs-Slow-A-CPU-Cache-Study
 
-# Compile each experiment
-gcc -O0 exp_a.c -o exp_a   # -O0 disables optimizations for honest measurements
+# Build all experiments and execute benchmarks automatically
+make run
+```
+
+**Option B: Manual Compilation with GCC**
+```bash
+cd experiments
+
+# Compile each experiment (-O0 disables optimizations for honest measurements)
+gcc -O0 exp_a.c -o exp_a
 gcc -O0 exp_b.c -o exp_b
 gcc -O0 exp_c.c -o exp_c
 gcc -O0 exp_d.c -o exp_d
