@@ -53,7 +53,7 @@ Cache-unfriendly code = jumps randomly in memory → lots of misses → SLOW
 
 This directly explains why libraries like **NumPy** and **Pandas** are built the way they are — their internal memory layout is specifically designed to maximize cache hits.
 
----
+--
 
 ## 📁 Project Structure
 
